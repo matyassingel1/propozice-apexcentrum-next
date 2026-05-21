@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[43729,["/propozice-apexcentrum-next/_next/static/chunks/0ygbcq0ikguoz.js","/propozice-apexcentrum-next/_next/static/chunks/10gczzhol9oa9.js"],"ViewportBoundary"]
+3:I[43729,["/propozice-apexcentrum-next/_next/static/chunks/0ygbcq0ikguoz.js","/propozice-apexcentrum-next/_next/static/chunks/10gczzhol9oa9.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"APEX medical centrum — zubní klinika, implantáty, ortodoncie | Kostelec na Hané"}],["$","meta","1",{"name":"description","content":"Stomatochirurgie, implantáty Straumann, estetická stomatologie a ortodoncie. Implantace celé čelisti v jedné návštěvě. Tým specialistů v APEX medical centrum."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"zT8Ud7PVffKrl7z1veLxu"}

@@ -1,0 +1,3 @@
+:HL["/propozice-apexcentrum-next/_next/static/chunks/10tr~3weps3xc.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300..600&family=Plus+Jakarta+Sans:wght@300..800&family=Newsreader:opsz,wght@6..72,200..700;ital@1&display=swap","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"pristup","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"zT8Ud7PVffKrl7z1veLxu"}
